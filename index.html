@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giovan Ramos — Actor</title>
+<meta name="description" content="Giovan Ramos, actor. Más de 25 años de trayectoria en cine, televisión, series, teatro y streaming.">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Georgia, 'Times New Roman', serif; color: #1a2332; background: #fff; line-height: 1.55; }
+  a { color: #0e2136; }
+  header { background: #0e2136; color: #fff; padding: 14px 22px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; position: sticky; top: 0; }
+  header .brand { font-size: 15px; letter-spacing: 3px; font-weight: 700; }
+  header .brand span { color: #c5a253; }
+  header nav a { color: #dbe3ec; text-decoration: none; margin-left: 18px; font-size: 13px; font-family: Arial, Helvetica, sans-serif; }
+  header nav a:hover { color: #c5a253; }
+  .hero { background: #0e2136; color: #fff; display: flex; gap: 34px; padding: 44px 22px; max-width: 1020px; margin: 0 auto; flex-wrap: wrap; }
+  .hero img { width: 260px; max-width: 100%; height: 320px; object-fit: cover; object-position: top center; border: 3px solid #c5a253; }
+  .hero h1 { font-size: 52px; line-height: 1; margin: 0; letter-spacing: 1px; }
+  .hero .role { color: #c5a253; letter-spacing: 8px; font-size: 18px; margin: 10px 0 4px; font-family: Arial, Helvetica, sans-serif; font-weight: 700; }
+  .hero .areas { letter-spacing: 2px; font-size: 12px; color: #dbe3ec; font-family: Arial, Helvetica, sans-serif; text-transform: uppercase; }
+  .hero p.lead { color: #e8edf3; max-width: 560px; }
+  .stats { display: flex; gap: 0; margin-top: 22px; border: 1px solid #e3ddcb; background: #faf7ef; color: #0e2136; max-width: 560px; flex-wrap: wrap; }
+  .stat { flex: 1; min-width: 90px; text-align: center; padding: 12px 6px; border-right: 1px solid #e3ddcb; }
+  .stat:last-child { border-right: none; }
+  .stat b { display: block; font-size: 24px; }
+  .stat span { font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: #6b7280; font-family: Arial, Helvetica, sans-serif; }
+  .btn { display: inline-block; margin-top: 18px; background: #c5a253; color: #0e2136; font-family: Arial, Helvetica, sans-serif; font-weight: 700; text-decoration: none; padding: 11px 20px; margin-right: 10px; }
+  .btn.ghost { background: transparent; color: #fff; border: 1px solid #c5a253; }
+  main { max-width: 1020px; margin: 0 auto; padding: 10px 22px 40px; }
+  section { padding: 26px 0 6px; }
+  h2 { font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #0e2136; border-bottom: 2px solid #c5a253; padding-bottom: 8px; font-family: Arial, Helvetica, sans-serif; }
+  table { width: 100%; border-collapse: collapse; font-family: Arial, Helvetica, sans-serif; font-size: 14px; }
+  td { padding: 7px 8px 7px 0; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+  td.year { white-space: nowrap; color: #6b7280; width: 90px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; }
+  .grid div { background: #f8f7f4; padding: 12px 14px; border-left: 3px solid #c5a253; }
+  .grid b { display: block; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #6b7280; margin-bottom: 3px; }
+  .cards { display: flex; gap: 16px; flex-wrap: wrap; }
+  .card { flex: 1; min-width: 240px; background: #0e2136; color: #fff; padding: 20px; text-align: center; }
+  .card b { display: block; font-size: 34px; color: #c5a253; }
+  .card span { font-family: Arial, Helvetica, sans-serif; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; }
+  .highlight { background: #faf7ef; border: 1px solid #e3ddcb; padding: 16px 18px; font-family: Arial, Helvetica, sans-serif; }
+  .highlight b { color: #0e2136; }
+  .highlight .big { font-size: 26px; color: #c5a253; font-family: Georgia, serif; }
+  ul.tight { font-family: Arial, Helvetica, sans-serif; font-size: 14px; columns: 2; column-gap: 30px; padding-left: 18px; }
+  ul.tight li { margin-bottom: 6px; }
+  .contact { background: #0e2136; color: #fff; padding: 30px 22px; text-align: center; }
+  .contact h2 { color: #fff; border-bottom-color: #c5a253; display: inline-block; }
+  .contact p { color: #dbe3ec; font-family: Arial, Helvetica, sans-serif; }
+  footer { text-align: center; color: #6b7280; font-size: 13px; padding: 18px; font-family: Arial, Helvetica, sans-serif; }
+  @media (max-width: 640px) { .hero h1 { font-size: 38px; } ul.tight { columns: 1; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">GIOVAN RAMOS <span>· ACTOR</span></div>
+  <nav>
+    <a href="#trayectoria">Trayectoria</a>
+    <a href="#television">Televisión</a>
+    <a href="#cine">Cine</a>
+    <a href="#formacion">Formación</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <img src="headshot.jpg" alt="Giovan Ramos, foto en traje azul">
+  <div>
+    <h1>GIOVAN<br>RAMOS</h1>
+    <p class="role">ACTOR</p>
+    <p class="areas">Cine · Televisión · Series · Teatro · Streaming</p>
+    <p class="lead">Más de 25 años de oficio, con la misma ilusión del primer día. Ha tenido la oportunidad de trabajar en México, Estados Unidos, España, Colombia y otros países de Latinoamérica, y de cada rodaje se ha llevado un aprendizaje.</p>
+    <div class="stats">
+      <div class="stat"><b>+25</b><span>Años</span></div>
+      <div class="stat"><b>52</b><span>Películas</span></div>
+      <div class="stat"><b>15</b><span>Telenovelas</span></div>
+      <div class="stat"><b>20</b><span>Series</span></div>
+      <div class="stat"><b>20</b><span>Obras</span></div>
+    </div>
+    <a class="btn" href="#contacto">Contacto para casting</a>
+    <a class="btn ghost" href="https://www.instagram.com/giovan_ramos" target="_blank" rel="noopener">Instagram @giovan_ramos</a>
+  </div>
+</div>
+
+<main>
+  <section id="trayectoria">
+    <h2>Perfil profesional</h2>
+    <p>Actor español con más de 25 años de trayectoria en cine, televisión y teatro. Ha desarrollado su carrera en México, Estados Unidos, España, Colombia y otros mercados de Latinoamérica, participando en producciones para cadenas de televisión, cine y plataformas audiovisuales. Destaca por su versatilidad interpretativa, su dominio de distintos acentos y su capacidad para abordar personajes protagonistas, coprotagonistas y antagónicos. Complementa su trayectoria con experiencia como productor, guionista y coach de actores, además de formación especializada en Estados Unidos, México, España y Cuba.</p>
+    <p>Su recorrido incluye 9 años de exclusividad con Televisa y 5 años de exclusividad con Telemundo Miami, trabajo reciente en Netflix y Lifetime, cinco producciones de cine entre 2024 y 2026 y microseries en ViX: un actor de oficio, constante y agradecido con cada producción que ha confiado en él.</p>
+    <div class="grid">
+      <div><b>Nacionalidad</b>Española</div>
+      <div><b>Edad interpretativa</b>45–55 años</div>
+      <div><b>Estatura</b>1,79 m</div>
+      <div><b>Idiomas</b>Español nativo · Inglés (80%) · Italiano (70%) · Catalán (90%)</div>
+      <div><b>Acentos</b>Mexicano · español · colombiano · cubano</div>
+      <div><b>Residencias profesionales</b>Ciudad de México · West Hollywood, California · Barcelona</div>
+      <div><b>Documentación</b>Visa de trabajo en EE. UU. · Residencia permanente en México</div>
+    </div>
+  </section>
+
+  <section id="television">
+    <h2>Telenovelas</h2>
+    <table>
+      <tr><td>Hasta el fin del mundo</td><td class="year">2014</td><td>Manolo Contreras — Televisa Univisión, México</td></tr>
+      <tr><td>Corazón partido</td><td class="year">2005–2006</td><td>Nelson — Telemundo, Miami</td></tr>
+      <tr><td>Anita no te rajes</td><td class="year">2004–2005</td><td>Ramiro Albornoz, antagonista — Telemundo, Miami</td></tr>
+      <tr><td>Clase 406</td><td class="year">2003</td><td>Televisa, México</td></tr>
+      <tr><td>Niña amada mía</td><td class="year">2002–2003</td><td>Edgar Ulloa, protagonista — Televisa, México</td></tr>
+      <tr><td>Por un beso</td><td class="year">2001–2002</td><td>Fabián — Televisa, México</td></tr>
+      <tr><td>Camila</td><td class="year">2000–2001</td><td>David — Televisa, México</td></tr>
+      <tr><td>La Usurpadora</td><td class="year">1998–1999</td><td>Donato — Televisa, México</td></tr>
+      <tr><td>Lazos de amor</td><td class="year">1995–1997</td><td>Armando — Televisa, México</td></tr>
+    </table>
+
+    <h2>Series y streaming</h2>
+    <table>
+      <tr><td>Amores que engañan</td><td class="year">2023</td><td>Pablo Méndez — Yahaira Films / Lifetime</td></tr>
+      <tr><td>Las viudas de los jueves</td><td class="year">2022–2023</td><td>Rubén Ramos — Woo Films / Netflix</td></tr>
+      <tr><td>Los Bellini</td><td class="year">2012</td><td>Paolo Bellini — Cadena Montecarlo, Uruguay</td></tr>
+      <tr><td>Cazadores de hombres</td><td class="year">2011</td><td>Antena 3, España</td></tr>
+      <tr><td>Cuenta atrás</td><td class="year">2011</td><td>Globomedia / TV Española</td></tr>
+      <tr><td>Hospital Central</td><td class="year">2010</td><td>Jesús — Telecinco, España</td></tr>
+      <tr><td>Acusados</td><td class="year">2008–2009</td><td>Ida y Vuelta / TVE</td></tr>
+      <tr><td>Herederos</td><td class="year">2008</td><td>Cuarzo Producciones / TVE</td></tr>
+      <tr><td>Padres e hijos</td><td class="year">2007–2008</td><td>Caracol Televisión, Colombia</td></tr>
+      <tr><td>Decisiones</td><td class="year">2006</td><td>México / Colombia</td></tr>
+    </table>
+    <p style="font-family: Arial, Helvetica, sans-serif; font-size: 13px; color: #6b7280;">Otros créditos televisivos: 700 euros · Sexo en Chueca.com · Escenas de matrimonio · Así es la vida · Lotería · Guerra de los sexos · Bibiana en la noche · Sábado Gigante.</p>
+
+    <h2>Microseries · ViX</h2>
+    <p style="font-family: Arial, Helvetica, sans-serif;">Acábame · Destinada a ser la dueña · Casada con mi peor error · Puse la trampa y yo caí · Los casi algo · Me enamoré de mi madrastra · Ámame y déjame ir</p>
+  </section>
+
+  <section id="cine">
+    <h2>Producciones recientes · Cine (2024–2026)</h2>
+    <p style="font-family: Arial, Helvetica, sans-serif;">Quiero pecar contigo · Asesino silencioso · La sociedad del crimen · Las Trans · Vampiro</p>
+
+    <h2>Experiencia en cine · Créditos seleccionados</h2>
+    <ul class="tight">
+      <li>Teléfono descompuesto (2020) — Armando</li>
+      <li>The Ride (2020) — El Güero, actor y productor</li>
+      <li>Delitos menores (2020) — Actor y productor</li>
+      <li>Lady of Guadalupe (2019) — Padre Escalada</li>
+      <li>Despedida de soltera (2019)</li>
+      <li>Las apariencias engañan (2018) — Actor y productor</li>
+      <li>El Director y la Modelo (2018)</li>
+      <li>Diario de una Prostituta (2017) — Protagonista / antagonista</li>
+      <li>Culpas Entrelazadas (2015) — Fernando Alejandro Mateos, España</li>
+      <li>El Aerolito (2014) — Comandante Gutiérrez</li>
+      <li>El Taxista (2014) — Teniente Ramírez</li>
+      <li>La Confusión (2014) — Rafael</li>
+      <li>La Escort (2013) — Gonzalo Lavín</li>
+      <li>El Cobrador (2013) — Comandante Gilberto</li>
+      <li>Jazive (2013) — Andrés, protagonista</li>
+      <li>La Mafia Muere (2012) — Gerardo</li>
+      <li>Héroes del Peligro (2012) — Ing. Francisco García</li>
+      <li>Herencia entre hermanos (2012) — Juan Carlos</li>
+      <li>Cuentas Pendientes (2008) — Leonel, España</li>
+      <li>La Ministra Inmoral (2007) — Rogelio, Colombia</li>
+      <li>Garabato (2006) — Candidato Buendía</li>
+      <li>Cursos Prenupciales (2005) — Lorenzo</li>
+      <li>Por Mujeres Como Tú (2003) — Luis</li>
+      <li>Mujeres Infieles (2002) — Armando</li>
+      <li>Ciclón (2000) — Sergio García, Miami / Puerto Rico</li>
+      <li>Sendero de Luz (1999) — Alejandro</li>
+    </ul>
+    <p style="font-family: Arial, Helvetica, sans-serif; font-size: 13px; color: #6b7280;">Otros créditos cinematográficos: Vecinos y amantes (2018) · Despedida de soltero (2018) · TAXI (2016) · otras producciones independientes.</p>
+
+    <h2>Teatro</h2>
+    <p>Participación en aproximadamente 20 obras teatrales en México, España y Latinoamérica. El escenario ha sido, desde el inicio, una de sus escuelas más queridas: allí aprendió el oficio que después ha llevado al cine y a la televisión.</p>
+  </section>
+
+  <section id="formacion">
+    <h2>Formación actoral y profesional</h2>
+    <div class="highlight">
+      <span class="big">2016</span><br>
+      <b>Posgrado · Actors Studio — Nueva York</b><br>
+      Un año de posgrado en el Actors Studio de Nueva York, EE. UU. (2016).
+    </div>
+    <p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px;">Lee Strasberg Theatre &amp; Film Institute — Nueva York · Actors Institute — Nueva York · Dramatic Theater Arts, University of Miami · Centro de Capacitación de Televisa — México, egresado · La Casa del Teatro — México, formación con José Caballero · Real Escuela Superior de Arte Dramático — Barcelona, formación con Pere Arnau · Taller de actuación con Marisa Paredes — Madrid · Talleres con Sergio Jiménez, Adriana Barraza y Patricia Reyes Espíndola — Televisa, México · Arte Dramático y Dirección de Actores, con Jaime Rubiales — San Antonio de los Baños, Cuba · Taller de dirección de actores — San Antonio de los Baños, Cuba, 2016.</p>
+
+    <h2>Experiencia y contratos exclusivos</h2>
+    <div class="cards">
+      <div class="card"><b>9 años</b><span>Exclusividad · Televisa</span><br><span style="text-transform:none; letter-spacing:0;">Televisa, México · 1995–2003</span></div>
+      <div class="card"><b>5 años</b><span>Exclusividad · Telemundo Miami</span><br><span style="text-transform:none; letter-spacing:0;">Telemundo, Miami · 2004–2009</span></div>
+    </div>
+    <p>Experiencia profesional en México, Estados Unidos, España, Colombia, Venezuela y Uruguay. Además de su trabajo como actor, ha participado como productor, guionista y coach de actores, con Clear Road Films.</p>
+  </section>
+</main>
+
+<div class="contact" id="contacto">
+  <h2>Contacto</h2>
+  <p>Bases: Ciudad de México · West Hollywood, California · Barcelona — Cine · Televisión · Streaming</p>
+  <a class="btn" href="mailto:ramosgiovan7@gmail.com">ramosgiovan7@gmail.com</a>
+  <a class="btn ghost" href="https://www.instagram.com/giovan_ramos" target="_blank" rel="noopener">Instagram @giovan_ramos</a>
+  <p style="margin-top: 22px;">Gracias por su tiempo y su consideración.<br>Sigo a sus órdenes para nuevos proyectos.</p>
+</div>
+
+<footer>Giovan Ramos · CV Artístico · Actor — Cine · Televisión · Series · Teatro · Streaming</footer>
+</body>
+</html>
