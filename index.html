@@ -46,6 +46,14 @@
   ul.tight { font-family: Arial, Helvetica, sans-serif; font-size: 14px; columns: 2; column-gap: 30px; padding-left: 18px; }
   ul.tight li { margin-bottom: 6px; }
   .contact { background: #0e2136; color: #fff; padding: 30px 22px; text-align: center; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+  .gallery figure { margin: 0; }
+  .gallery img { width: 100%; height: 320px; object-fit: cover; object-position: top center; display: block; border: 1px solid #e3ddcb; }
+  .gallery figcaption { font-family: Arial, Helvetica, sans-serif; font-size: 13px; color: #6b7280; padding: 8px 2px 0; }
+  .videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+  .videos figure { margin: 0; }
+  .videos video { width: 100%; max-height: 480px; display: block; background: #0e2136; }
+  .videos figcaption { font-family: Arial, Helvetica, sans-serif; font-size: 13px; color: #6b7280; padding: 8px 2px 0; }
   .contact h2 { color: #fff; border-bottom-color: #c5a253; display: inline-block; }
   .contact p { color: #dbe3ec; font-family: Arial, Helvetica, sans-serif; }
   footer { text-align: center; color: #6b7280; font-size: 13px; padding: 18px; font-family: Arial, Helvetica, sans-serif; }
@@ -57,6 +65,7 @@
   <div class="brand">GIOVAN RAMOS <span>· ACTOR</span></div>
   <nav>
     <a href="#trayectoria">Trayectoria</a>
+    <a href="#galeria">Galería</a>
     <a href="#television">Televisión</a>
     <a href="#cine">Cine</a>
     <a href="#formacion">Formación</a>
@@ -96,6 +105,26 @@
       <div><b>Acentos</b>Mexicano · español · colombiano · cubano</div>
       <div><b>Residencias profesionales</b>Ciudad de México · West Hollywood, California · Barcelona</div>
       <div><b>Documentación</b>Visa de trabajo en EE. UU. · Residencia permanente en México</div>
+    </div>
+  </section>
+
+  <section id="galeria">
+    <h2>Galería</h2>
+    <div class="gallery">
+      <figure><img src="galeria/foto-traje-azul.jpg" alt="Giovan Ramos, retrato en traje azul" loading="lazy"><figcaption>Retrato en traje azul</figcaption></figure>
+      <figure><img src="galeria/foto-traje-blanco.jpg" alt="Giovan Ramos, traje blanco y camisa azul" loading="lazy"><figcaption>Traje blanco</figcaption></figure>
+      <figure><img src="galeria/foto-traje-marron.jpg" alt="Giovan Ramos, abrigo marrón y cuello de tortuga negro" loading="lazy"><figcaption>Abrigo marrón</figcaption></figure>
+      <figure><img src="galeria/dante-night-show-1.jpg" alt="Giovan Ramos en el Dante Night Show" loading="lazy"><figcaption>Dante Night Show</figcaption></figure>
+      <figure><img src="galeria/dante-night-show-2.jpg" alt="Giovan Ramos en el Dante Night Show" loading="lazy"><figcaption>Dante Night Show</figcaption></figure>
+      <figure><img src="galeria/dante-night-show-3.jpg" alt="Giovan Ramos saludando en el Dante Night Show" loading="lazy"><figcaption>Dante Night Show</figcaption></figure>
+      <figure><img src="galeria/detras-de-camaras-1.jpg" alt="Giovan Ramos detrás de cámaras" loading="lazy"><figcaption>Detrás de cámaras</figcaption></figure>
+      <figure><img src="galeria/detras-de-camaras-2.jpg" alt="Giovan Ramos con una compañera de reparto" loading="lazy"><figcaption>Con una compañera de reparto</figcaption></figure>
+    </div>
+
+    <h2>Showreel</h2>
+    <div class="videos">
+      <figure><video src="videos/showreel-1.mp4" controls preload="metadata" playsinline></video><figcaption>Showreel — Giovan Ramos, actor</figcaption></figure>
+      <figure><video src="videos/showreel-2.mp4" controls preload="metadata" playsinline></video><figcaption>Showreel — Giovan Ramos, actor</figcaption></figure>
     </div>
   </section>
 
