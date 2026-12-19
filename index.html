@@ -429,10 +429,12 @@
 <audio id="musicAudio" preload="none"></audio>
 <script>
 (function(){var b=document.getElementById('musicBtn'),a=document.getElementById('musicAudio');
-var tracks=['audio/musica-lounge.mp3','audio/musica-lounge-2.mp3','audio/musica-lounge-3.mp3','audio/musica-lounge-4.mp3'],i=0;
+var tracks=['audio/estilo-bossa.mp3','audio/estilo-piano.mp3','audio/estilo-swing.mp3','audio/estilo-chill.mp3','audio/estilo-bolero.mp3','audio/estilo-funk.mp3','audio/musica-lounge.mp3'],i=0,timer=null;
 a.volume=0.5;a.src=tracks[0];
-a.addEventListener('ended',function(){i=(i+1)%tracks.length;a.src=tracks[i];a.play();});
-b.addEventListener('click',function(){if(a.paused){a.play();b.textContent='❚❚ Música';}else{a.pause();b.textContent='♪ Música';}});})();
+function next(){i=(i+1)%tracks.length;a.src=tracks[i];a.play();}
+a.addEventListener('ended',next);
+function startTimer(){clearInterval(timer);timer=setInterval(function(){if(!a.paused)next();},10000);}
+b.addEventListener('click',function(){if(a.paused){a.play();startTimer();b.textContent='❚❚ Música';}else{a.pause();clearInterval(timer);b.textContent='♪ Música';}});})();
 </script>
 </body>
 </html>
